@@ -1,0 +1,6 @@
+pandas
+matplotlib
+python-dotenv
+langchain-groq
+langchain-experimental
+langchain-core
