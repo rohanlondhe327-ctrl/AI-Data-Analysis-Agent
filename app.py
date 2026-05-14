@@ -27,4 +27,5 @@ agent = create_pandas_dataframe_agent(
 
 response = agent.run("What is the average loan amount for each loan status?")
 print(response)
+plt.show()
 
